@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-24T23:24:53.920Z",
+  "lastSynced": "2026-12-25T05:43:09.782Z",
   "lastSyncStatus": "error",
   "lastSyncMessage": "Scoreboard fetch failed: ESPN https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20260611-20260719&limit=200 → 400: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
   "teams": {
